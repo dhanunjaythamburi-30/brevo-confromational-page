@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Confirmed - PharmaVerse</title>
+    <meta name="description" content="Your order has been confirmed and will be delivered via email within 2 minutes">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Header Section -->
+        <header class="confirmation-header">
+            <div class="success-icon">
+                <svg width="72" height="72" viewBox="0 0 72 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="36" cy="36" r="36" fill="var(--color-success)" />
+                    <path d="M22 36.5L30 44.5L50 24.5" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </div>
+            <h1 class="confirmation-title">Order Confirmed!</h1>
+            <p class="confirmation-subtitle">Your digital notes are being prepared for delivery</p>
+        </header>
+
+        <!-- Delivery Information Section -->
+        <section class="delivery-section">
+            <div class="card">
+                <div class="card__body">
+                    <h2>📧 Email Delivery</h2>
+                    <div class="delivery-info">
+                        <p class="delivery-message">
+                            <strong>Your notes will be delivered via email to your registered email address within 2 minutes.</strong>
+                        </p>
+                        <div class="delivery-instructions">
+                            <h3>What to expect:</h3>
+                            <ul>
+                                <li>Check your inbox for an email from PharmaVerse</li>
+                                <li>If not received, please check your spam/junk folder</li>
+                                <li>The email will contain download links for your notes</li>
+                                <li>Links will be valid for 30 days from purchase</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Next Steps Section -->
+        <section class="next-steps-section">
+            <div class="card">
+                <div class="card__body">
+                    <h2>📋 What Happens Next</h2>
+                    <div class="delivery-timeline">
+                        <div class="timeline-step active">
+                            <div class="step-indicator">
+                                <div class="step-number">1</div>
+                            </div>
+                            <div class="step-content">
+                                <h4>Processing</h4>
+                                <p>Your order is being processed</p>
+                            </div>
+                        </div>
+                        <div class="timeline-step">
+                            <div class="step-indicator">
+                                <div class="step-number">2</div>
+                            </div>
+                            <div class="step-content">
+                                <h4>Email Preparation</h4>
+                                <p>Notes are being attached to your email</p>
+                            </div>
+                        </div>
+                        <div class="timeline-step">
+                            <div class="step-indicator">
+                                <div class="step-number">3</div>
+                            </div>
+                            <div class="step-content">
+                                <h4>Delivery</h4>
+                                <p>Email sent to your registered address</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Action Buttons -->
+        <section class="actions-section">
+            <div class="action-buttons">
+                <a href="https://sassy-thursday-f37.notion.site/EXPLORE-COURSES-24c6c8a49f0080fd8cc2c06b78ef3e35?source=copy_link" 
+                   target="_blank" 
+                   class="btn btn--primary btn--full-width">
+                    📚 Browse More Notes
+                </a>
+                <button class="btn btn--outline btn--full-width" id="contactSupportBtn">
+                    💬 Contact Support
+                </button>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="page-footer">
+            <div class="footer-content">
+                <h3>PharmaVerse</h3>
+                <p>Your trusted partner in pharmaceutical education</p>
+                <p class="footer-note">Questions? We're here to help 24/7</p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Support Modal -->
+    <div id="supportModal" class="modal hidden">
+        <div class="modal-backdrop" id="modalBackdrop"></div>
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Contact Support</h3>
+                <button class="modal-close" id="modalClose">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="18" y1="6" x2="6" y2="18"></line>
+                        <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+            <div class="modal-body">
+                <p>Get in touch with our support team:</p>
+                <div class="contact-methods">
+                    <a href="mailto:pharmaverse003@gmail.com" class="contact-method">
+                        <div class="contact-icon">📧</div>
+                        <div class="contact-details">
+                            <strong>Email</strong>
+                            <span>pharmaverse003@gmail.com</span>
+                        </div>
+                    </a>
+                    <a href="https://wa.me/917013316551" target="_blank" class="contact-method">
+                        <div class="contact-icon">📱</div>
+                        <div class="contact-details">
+                            <strong>WhatsApp</strong>
+                            <span>+91 7013316551</span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
